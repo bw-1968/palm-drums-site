@@ -17,6 +17,10 @@
   };
 
   const url = new URL(window.location.href);
+  const latinAmericanSpanishRegions = new Set([
+    "419", "ar", "bo", "cl", "co", "cr", "cu", "do", "ec", "gt",
+    "hn", "mx", "ni", "pa", "pe", "pr", "py", "sv", "us", "uy", "ve",
+  ]);
 
   function supportedLanguage(tag) {
     if (!tag) return undefined;
@@ -24,9 +28,12 @@
     const exact = Object.keys(languages).find(language => language.toLowerCase() === normalized);
     if (exact) return exact;
     if (/^zh-(hant|tw|hk|mo)(-|$)/.test(normalized)) return "zh-Hant";
-    const primary = normalized.split("-")[0];
+    const [primary, ...subtags] = normalized.split("-");
     if (primary === "zh") return "zh-Hans";
-    if (primary === "es") return "es-ES";
+    if (primary === "es") {
+      const region = subtags.find(subtag => /^[a-z]{2}$|^\d{3}$/.test(subtag));
+      return latinAmericanSpanishRegions.has(region) ? "es-MX" : "es-ES";
+    }
     if (primary === "pt") return "pt-BR";
     return Object.hasOwn(languages, primary) ? primary : undefined;
   }

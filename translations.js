@@ -1,6 +1,6 @@
 const siteTranslations = {
   "de": {
-    "support.title": "Palm Drums-Unterstützung",
+    "support.title": "Support für Palm Drums",
     "support.restore.title": "Pro wiederherstellen",
     "support.restore.body": "Öffnen Sie Palm Drums, gehen Sie zu Einstellungen, wählen Sie das Pro-Upgrade aus und tippen Sie auf Käufe wiederherstellen. Verwenden Sie das Apple-Konto, mit dem Sie ursprünglich gekauft haben.",
     "support.save.title": "Speichern Sie ein Performance-Video",
@@ -15,7 +15,7 @@ const siteTranslations = {
     "privacy.purchases.title": "Käufe, Teilen und Backups",
     "privacy.purchases.body": "Apple wickelt Einkäufe über den App Store ab. Palm Drums verwendet StoreKit, um zu prüfen, ob Pro entsperrt ist, und um Einkäufe wiederherzustellen. Wenn Sie einen Export speichern oder freigeben, verarbeitet das von Ihnen gewählte Ziel die Kopie gemäß seinen eigenen Einstellungen und Richtlinien. Ihre Geräteeinstellungen erlauben möglicherweise auch Systemsicherungen.",
     "privacy.retention.title": "Aufbewahrung und Löschung",
-    "privacy.retention.body": "Sie können importierte Titel und gespeicherte Werke in der App löschen. Um lokale App-Daten in iOS zu löschen, wählen Sie „App löschen“. Die Offload-App speichert Dokumente und Daten. Löschen Sie Kopien, die in Fotos, Dateien oder anderen Zielen gespeichert sind, separat. Sie können den Zugriff auf Bluetooth und Fotos in den iOS-Einstellungen ändern.",
+    "privacy.retention.body": "Du kannst importierte Tracks und gespeicherte Aufnahmen in der App löschen. Um lokale App-Daten zu entfernen, wähle in iOS „App löschen“. Bei „App auslagern“ bleiben Dokumente und Daten erhalten. Lösche Kopien in „Fotos“, „Dateien“ oder an anderen Speicherorten separat. Den Zugriff auf Bluetooth und Fotos kannst du in den iOS-Einstellungen ändern.",
     "privacy.contact.title": "Kontakt",
     "privacy.contact.body": "Wenn Sie gbw196688@126.com eine E-Mail für Support- oder Datenschutzanfragen senden, erhalten wir Ihre E-Mail-Adresse, Nachricht und alle Anhänge, die Sie senden möchten. Unser E-Mail-Anbieter verarbeitet die Korrespondenz, die wir zur Beantwortung und Lösung Ihrer Anfrage nutzen. Wir bewahren sie auf, solange sie zur Bearbeitung der Anfrage und etwaiger Folgemaßnahmen benötigt werden oder wenn dies gesetzlich vorgeschrieben ist. Sie können die Löschung unter derselben E-Mail-Adresse beantragen.",
     "nav.support": "Support",
@@ -46,11 +46,11 @@ const siteTranslations = {
     "nav.language": "Language"
   },
   "es-ES": {
-    "support.title": "Soporte para tambores de palma",
+    "support.title": "Soporte de Palm Drums",
     "support.restore.title": "Restaurar Pro",
     "support.restore.body": "Abra Palm Drums, vaya a Configuración, seleccione la actualización Pro y toque Restaurar compras. Utilice la cuenta de Apple con la que compró originalmente.",
-    "support.save.title": "Guardar un vídeo de actuación",
-    "support.save.body": "Desde la vista previa del video, elija Guardar en fotos o Compartir. Si se denegó el acceso a Fotos, puede cambiarlo en la Configuración de iOS o exportarlo usando Compartir.",
+    "support.save.title": "Guardar un vídeo de tu actuación",
+    "support.save.body": "En la vista previa del vídeo, elige «Guardar en Fotos» o «Compartir». Si denegaste el acceso a Fotos, puedes cambiarlo en los ajustes de iOS o exportar el vídeo con «Compartir».",
     "support.contact.body": "Para problemas con la aplicación, incluya el modelo de su dispositivo, la versión de iOS, la versión de la aplicación y los pasos que llevaron al problema.",
     "support.eula": "Acuerdo de licencia de usuario final estándar de Apple",
     "privacy.title": "política de privacidad",
@@ -61,7 +61,7 @@ const siteTranslations = {
     "privacy.purchases.title": "Compras, uso compartido y copias de seguridad",
     "privacy.purchases.body": "Apple procesa compras a través de la App Store. Palm Drums usa StoreKit para verificar si Pro está desbloqueado y restaurar compras. Cuando guarda o comparte una exportación, el destino elegido maneja esa copia según sus propias configuraciones y políticas. La configuración de su dispositivo también puede permitir copias de seguridad del sistema.",
     "privacy.retention.title": "Retención y eliminación",
-    "privacy.retention.body": "Puedes eliminar pistas importadas y trabajos guardados en la aplicación. Para borrar los datos de la aplicación local en iOS, elija Eliminar aplicación. La aplicación Offload mantiene documentos y datos. Elimine las copias guardadas en Fotos, Archivos u otros destinos por separado. Puedes cambiar el acceso a Bluetooth y Fotos en la configuración de iOS.",
+    "privacy.retention.body": "Puedes eliminar las pistas importadas y las grabaciones guardadas desde la app. Para borrar los datos locales, elige «Eliminar app» en iOS. La opción «Descargar app» conserva los documentos y datos. Elimina por separado las copias guardadas en Fotos, Archivos u otras ubicaciones. Puedes cambiar el acceso a Bluetooth y Fotos en los ajustes de iOS.",
     "privacy.contact.title": "Contacto",
     "privacy.contact.body": "Si envía un correo electrónico a gbw196688@126.com para solicitar asistencia o solicitudes de privacidad, recibiremos su dirección de correo electrónico, mensaje y cualquier archivo adjunto que elija enviar. Nuestro proveedor de correo electrónico procesa la correspondencia, que utilizamos para responder y resolver su solicitud. Lo conservamos mientras sea necesario para gestionar la solicitud y cualquier seguimiento, o según lo exija la ley. Puede solicitar la eliminación en la misma dirección de correo electrónico.",
     "nav.support": "Soporte",
@@ -69,11 +69,11 @@ const siteTranslations = {
     "nav.language": "Idioma"
   },
   "es-MX": {
-    "support.title": "Soporte para tambores de palma",
+    "support.title": "Soporte de Palm Drums",
     "support.restore.title": "Restaurar Pro",
     "support.restore.body": "Abra Palm Drums, vaya a Configuración, seleccione la actualización Pro y toque Restaurar compras. Utilice la cuenta de Apple con la que compró originalmente.",
-    "support.save.title": "Guardar un vídeo de actuación",
-    "support.save.body": "Desde la vista previa del video, elija Guardar en fotos o Compartir. Si se denegó el acceso a Fotos, puede cambiarlo en la Configuración de iOS o exportarlo usando Compartir.",
+    "support.save.title": "Guardar un video de tu interpretación",
+    "support.save.body": "En la vista previa del video, elige “Guardar en Fotos” o “Compartir”. Si no diste acceso a Fotos, puedes cambiar el permiso en la configuración de iOS o exportar el video con “Compartir”.",
     "support.contact.body": "Para problemas con la aplicación, incluya el modelo de su dispositivo, la versión de iOS, la versión de la aplicación y los pasos que llevaron al problema.",
     "support.eula": "Acuerdo de licencia de usuario final estándar de Apple",
     "privacy.title": "política de privacidad",
@@ -84,7 +84,7 @@ const siteTranslations = {
     "privacy.purchases.title": "Compras, uso compartido y copias de seguridad",
     "privacy.purchases.body": "Apple procesa compras a través de la App Store. Palm Drums usa StoreKit para verificar si Pro está desbloqueado y restaurar compras. Cuando guarda o comparte una exportación, el destino elegido maneja esa copia según sus propias configuraciones y políticas. La configuración de su dispositivo también puede permitir copias de seguridad del sistema.",
     "privacy.retention.title": "Retención y eliminación",
-    "privacy.retention.body": "Puedes eliminar pistas importadas y trabajos guardados en la aplicación. Para borrar los datos de la aplicación local en iOS, elija Eliminar aplicación. La aplicación Offload mantiene documentos y datos. Elimine las copias guardadas en Fotos, Archivos u otros destinos por separado. Puedes cambiar el acceso a Bluetooth y Fotos en la configuración de iOS.",
+    "privacy.retention.body": "Puedes eliminar las pistas importadas y las grabaciones guardadas desde la app. Para borrar los datos locales, elige “Eliminar app” en iOS. La opción que quita solo la app del almacenamiento conserva los documentos y datos. Elimina por separado las copias guardadas en Fotos, Archivos u otras ubicaciones. Puedes cambiar el acceso a Bluetooth y Fotos en la configuración de iOS.",
     "privacy.contact.title": "Contacto",
     "privacy.contact.body": "Si envía un correo electrónico a gbw196688@126.com para solicitar asistencia o solicitudes de privacidad, recibiremos su dirección de correo electrónico, mensaje y cualquier archivo adjunto que elija enviar. Nuestro proveedor de correo electrónico procesa la correspondencia, que utilizamos para responder y resolver su solicitud. Lo conservamos mientras sea necesario para gestionar la solicitud y cualquier seguimiento, o según lo exija la ley. Puede solicitar la eliminación en la misma dirección de correo electrónico.",
     "nav.support": "Soporte",
@@ -92,7 +92,7 @@ const siteTranslations = {
     "nav.language": "Idioma"
   },
   "fr": {
-    "support.title": "Prise en charge des tambours de palme",
+    "support.title": "Assistance Palm Drums",
     "support.restore.title": "Restaurer Pro",
     "support.restore.body": "Ouvrez Palm Drums, accédez à Paramètres, sélectionnez la mise à niveau Pro et appuyez sur Restaurer les achats. Utilisez le compte Apple avec lequel vous avez initialement acheté.",
     "support.save.title": "Enregistrer une vidéo de performance",
@@ -107,7 +107,7 @@ const siteTranslations = {
     "privacy.purchases.title": "Achats, partages et sauvegardes",
     "privacy.purchases.body": "Apple traite les achats via l'App Store. Palm Drums utilise StoreKit pour vérifier si Pro est déverrouillé et restaurer les achats. Lorsque vous enregistrez ou partagez une exportation, la destination choisie gère cette copie selon ses propres paramètres et politiques. Les paramètres de votre appareil peuvent également autoriser les sauvegardes du système.",
     "privacy.retention.title": "Conservation et suppression",
-    "privacy.retention.body": "Vous pouvez supprimer les pistes importées et les œuvres enregistrées dans l'application. Pour effacer les données de l'application locale dans iOS, choisissez Supprimer l'application. Offload App conserve les documents et les données. Supprimez séparément les copies enregistrées dans Photos, Fichiers ou autres destinations. Vous pouvez modifier l'accès à Bluetooth et aux photos dans les paramètres iOS.",
+    "privacy.retention.body": "Vous pouvez supprimer les pistes importées et les enregistrements sauvegardés depuis l’app. Pour effacer les données locales, choisissez « Supprimer l’app » dans iOS. L’option qui retire uniquement l’app du stockage conserve ses documents et ses données. Supprimez séparément les copies conservées dans Photos, Fichiers ou à d’autres emplacements. Vous pouvez modifier l’accès au Bluetooth et à Photos dans les réglages iOS.",
     "privacy.contact.title": "Contact",
     "privacy.contact.body": "Si vous envoyez un e-mail à gbw196688@126.com pour des demandes d'assistance ou de confidentialité, nous recevons votre adresse e-mail, votre message et toutes les pièces jointes que vous choisissez d'envoyer. Notre fournisseur de messagerie traite la correspondance que nous utilisons pour répondre et résoudre votre demande. Nous les conservons tant que cela est nécessaire pour traiter la demande et son éventuel suivi, ou lorsque la loi l'exige. Vous pouvez demander la suppression à la même adresse e-mail.",
     "nav.support": "Assistance",
@@ -115,7 +115,7 @@ const siteTranslations = {
     "nav.language": "Langue"
   },
   "id": {
-    "support.title": "Dukungan Gendang Palm",
+    "support.title": "Dukungan Palm Drums",
     "support.restore.title": "Pulihkan Pro",
     "support.restore.body": "Buka Palm Drums, buka Pengaturan, pilih peningkatan Pro, dan ketuk Pulihkan Pembelian. Gunakan Akun Apple yang pertama kali Anda gunakan untuk membeli.",
     "support.save.title": "Simpan video pertunjukan",
@@ -130,7 +130,7 @@ const siteTranslations = {
     "privacy.purchases.title": "Pembelian, berbagi, dan pencadangan",
     "privacy.purchases.body": "Apple memproses pembelian melalui App Store. Palm Drums menggunakan StoreKit untuk memeriksa apakah Pro tidak terkunci dan memulihkan pembelian. Saat Anda menyimpan atau membagikan ekspor, tujuan yang Anda pilih akan menangani salinan tersebut berdasarkan pengaturan dan kebijakannya sendiri. Pengaturan perangkat Anda mungkin juga mengizinkan pencadangan sistem.",
     "privacy.retention.title": "Retensi dan penghapusan",
-    "privacy.retention.body": "Anda dapat menghapus trek yang diimpor dan karya tersimpan di aplikasi. Untuk menghapus data aplikasi lokal di iOS, pilih Hapus Aplikasi. Aplikasi Offload menyimpan dokumen dan data. Hapus salinan yang disimpan ke Foto, File, atau tujuan lain secara terpisah. Anda dapat mengubah akses ke Bluetooth dan Foto di Pengaturan iOS.",
+    "privacy.retention.body": "Anda dapat menghapus trek yang diimpor dan rekaman yang disimpan dari dalam app. Untuk menghapus data lokal, pilih Hapus App di iOS. Opsi yang hanya mengeluarkan app dari penyimpanan tetap menyimpan dokumen dan datanya. Hapus secara terpisah salinan di Foto, File, atau lokasi lain. Anda dapat mengubah akses ke Bluetooth dan Foto di pengaturan iOS.",
     "privacy.contact.title": "Kontak",
     "privacy.contact.body": "Jika Anda mengirim email ke gbw196688@126.com untuk permintaan dukungan atau privasi, kami menerima alamat email, pesan, dan lampiran apa pun yang Anda pilih untuk dikirim. Penyedia email kami memproses korespondensi, yang kami gunakan untuk menanggapi dan menyelesaikan permintaan Anda. Kami menyimpannya selama diperlukan untuk menangani permintaan dan tindak lanjutnya, atau sebagaimana diwajibkan oleh hukum. Anda dapat meminta penghapusan di alamat email yang sama.",
     "nav.support": "Dukungan",
@@ -138,7 +138,7 @@ const siteTranslations = {
     "nav.language": "Bahasa"
   },
   "it": {
-    "support.title": "Supporto per tamburi da palma",
+    "support.title": "Supporto per Palm Drums",
     "support.restore.title": "Ripristina professionista",
     "support.restore.body": "Apri Palm Drums, vai su Impostazioni, seleziona l'aggiornamento Pro e tocca Ripristina acquisti. Utilizza l'account Apple con cui hai effettuato l'acquisto originariamente.",
     "support.save.title": "Salva un video della performance",
@@ -153,7 +153,7 @@ const siteTranslations = {
     "privacy.purchases.title": "Acquisti, condivisione e backup",
     "privacy.purchases.body": "Apple elabora gli acquisti tramite l'App Store. Palm Drums utilizza StoreKit per verificare se Pro è sbloccato e per ripristinare gli acquisti. Quando salvi o condividi un'esportazione, la destinazione prescelta gestisce la copia in base alle proprie impostazioni e policy. Le impostazioni del tuo dispositivo potrebbero consentire anche i backup di sistema.",
     "privacy.retention.title": "Conservazione e cancellazione",
-    "privacy.retention.body": "Puoi eliminare le tracce importate e i lavori salvati nell'app. Per cancellare i dati delle app locali in iOS, scegli Elimina app. L'App Offload conserva documenti e dati. Elimina le copie salvate in Foto, File o altre destinazioni separatamente. Puoi modificare l'accesso a Bluetooth e Foto nelle Impostazioni iOS.",
+    "privacy.retention.body": "Puoi eliminare le tracce importate e le registrazioni salvate direttamente nell’app. Per cancellare i dati locali, seleziona “Elimina app” in iOS. L’opzione “Disinstalla app” conserva documenti e dati. Elimina separatamente le copie salvate in Foto, File o altre destinazioni. Puoi modificare l’accesso a Bluetooth e Foto nelle impostazioni di iOS.",
     "privacy.contact.title": "Contatto",
     "privacy.contact.body": "Se invii un'e-mail a gbw196688@126.com per richieste di supporto o privacy, riceviamo il tuo indirizzo e-mail, il messaggio e tutti gli allegati che scegli di inviare. Il nostro provider di posta elettronica elabora la corrispondenza, che utilizziamo per rispondere e risolvere la tua richiesta. Li conserviamo per il periodo necessario a gestire la richiesta e qualsiasi follow-up, o come richiesto dalla legge. Allo stesso indirizzo email è possibile richiederne la cancellazione.",
     "nav.support": "Supporto",
@@ -161,7 +161,7 @@ const siteTranslations = {
     "nav.language": "Lingua"
   },
   "ja": {
-    "support.title": "Palm ドラムのサポート",
+    "support.title": "Palm Drums サポート",
     "support.restore.title": "復元プロ",
     "support.restore.body": "Palm Drums を開き、[設定] に移動して、Pro アップグレードを選択し、[購入を復元] をタップします。最初に購入した Apple アカウントを使用します。",
     "support.save.title": "パフォーマンスビデオを保存する",
@@ -176,7 +176,7 @@ const siteTranslations = {
     "privacy.purchases.title": "購入、共有、バックアップ",
     "privacy.purchases.body": "Apple は App Store を通じて購入を処理します。 Palm Drums は StoreKit を使用して Pro のロックが解除されているかどうかを確認し、購入を復元します。エクスポートを保存または共有すると、選択した宛先はそのコピーを独自の設定とポリシーに基づいて処理します。デバイスの設定により、システムのバックアップが許可される場合もあります。",
     "privacy.retention.title": "保存と削除",
-    "privacy.retention.body": "インポートした楽曲やアプリ内に保存した作品を削除できます。 iOS でローカル アプリ データをクリアするには、[アプリの削除] を選択します。オフロードアプリはドキュメントとデータを保管します。写真、ファイル、またはその他の保存先に保存されたコピーを個別に削除します。 iOS 設定で Bluetooth と写真へのアクセスを変更できます。",
+    "privacy.retention.body": "読み込んだ伴奏や保存した演奏はアプリ内で削除できます。端末上のアプリデータを消去するには、iOSで「アプリを削除」を選択してください。「アプリを取り除く」を選ぶと、書類とデータは残ります。「写真」や「ファイル」などに保存したコピーは、保存先で個別に削除してください。Bluetoothと「写真」へのアクセスはiOSの設定で変更できます。",
     "privacy.contact.title": "接触",
     "privacy.contact.body": "サポートまたはプライバシーのリクエストのために gbw196688@126.com に電子メールを送信すると、当社はあなたの電子メール アドレス、メッセージ、および送信することを選択した添付ファイルを受け取ります。当社の電子メール プロバイダーは通信を処理し、お客様のリクエストに応答して解決するために使用します。当社は、リクエストやフォローアップの処理に必要な間、または法律で義務付けられている間、この情報を保管します。同じメールアドレスで削除リクエストを行うことができます。",
     "nav.support": "サポート",
@@ -184,7 +184,7 @@ const siteTranslations = {
     "nav.language": "言語"
   },
   "ko": {
-    "support.title": "팜 드럼 지원",
+    "support.title": "Palm Drums 지원",
     "support.restore.title": "프로 복원",
     "support.restore.body": "Palm Drums를 열고 설정으로 이동하여 Pro 업그레이드를 선택한 다음 구매 복원을 탭하세요. 원래 구입했던 Apple 계정을 사용하세요.",
     "support.save.title": "공연 영상 저장",
@@ -199,7 +199,7 @@ const siteTranslations = {
     "privacy.purchases.title": "구매, 공유, 백업",
     "privacy.purchases.body": "Apple은 App Store를 통해 구매를 처리합니다. Palm Drums는 StoreKit을 사용하여 Pro가 잠금 해제되었는지 확인하고 구매를 복원합니다. 내보내기를 저장하거나 공유하면 선택한 대상은 자체 설정 및 정책에 따라 해당 복사본을 처리합니다. 장치 설정에서 시스템 백업을 허용할 수도 있습니다.",
     "privacy.retention.title": "보유 및 삭제",
-    "privacy.retention.body": "가져온 트랙과 저장된 작품을 앱에서 삭제할 수 있습니다. iOS에서 로컬 앱 데이터를 지우려면 앱 삭제를 선택합니다. Offload 앱은 문서와 데이터를 보관합니다. 사진, 파일 또는 기타 대상에 저장된 사본을 별도로 삭제하세요. iOS 설정에서 Bluetooth 및 사진에 대한 액세스를 변경할 수 있습니다.",
+    "privacy.retention.body": "가져온 반주와 저장한 연주는 앱에서 삭제할 수 있습니다. 기기에 저장된 앱 데이터를 지우려면 iOS에서 ‘앱 삭제’를 선택하세요. ‘앱 정리하기’를 선택하면 문서와 데이터는 유지됩니다. 사진, 파일 또는 다른 위치에 저장한 사본은 별도로 삭제하세요. Bluetooth 및 사진 접근 권한은 iOS 설정에서 변경할 수 있습니다.",
     "privacy.contact.title": "연락하다",
     "privacy.contact.body": "지원 또는 개인 정보 보호 요청을 위해 gbw196688@126.com에 이메일을 보내면 당사는 귀하의 이메일 주소, 메시지 및 귀하가 보내기로 선택한 모든 첨부 파일을 받게 됩니다. 당사의 이메일 제공업체는 귀하의 요청에 응답하고 해결하는 데 사용하는 서신을 처리합니다. 당사는 요청 및 후속 조치를 처리하는 데 필요한 동안 또는 법률에서 요구하는 대로 해당 정보를 보관합니다. 동일한 이메일 주소로 삭제를 요청하실 수 있습니다.",
     "nav.support": "지원",
@@ -207,7 +207,7 @@ const siteTranslations = {
     "nav.language": "언어"
   },
   "pt-BR": {
-    "support.title": "Suporte para bateria de palma",
+    "support.title": "Suporte do Palm Drums",
     "support.restore.title": "Restaurar Pro",
     "support.restore.body": "Abra Palm Drums, vá para Configurações, selecione a atualização Pro e toque em Restaurar compras. Use a conta Apple com a qual você comprou originalmente.",
     "support.save.title": "Salve um vídeo de performance",
@@ -222,7 +222,7 @@ const siteTranslations = {
     "privacy.purchases.title": "Compras, compartilhamento e backups",
     "privacy.purchases.body": "A Apple processa compras através da App Store. Palm Drums usa StoreKit para verificar se o Pro está desbloqueado e para restaurar compras. Quando você salva ou compartilha uma exportação, o destino escolhido trata essa cópia de acordo com suas próprias configurações e políticas. As configurações do seu dispositivo também podem permitir backups do sistema.",
     "privacy.retention.title": "Retenção e exclusão",
-    "privacy.retention.body": "Você pode excluir faixas importadas e obras salvas no aplicativo. Para limpar os dados do aplicativo local no iOS, escolha Excluir aplicativo. Offload App mantém documentos e dados. Exclua cópias salvas em Fotos, Arquivos ou outros destinos separadamente. Você pode alterar o acesso ao Bluetooth e ao Fotos nas configurações do iOS.",
+    "privacy.retention.body": "Você pode apagar as faixas importadas e as gravações salvas no app. Para apagar os dados locais, selecione “Apagar App” no iOS. A opção “Desinstalar App” mantém os documentos e os dados. Apague separadamente as cópias salvas no Fotos, no Arquivos ou em outros locais. Você pode alterar o acesso ao Bluetooth e ao Fotos nos Ajustes do iOS.",
     "privacy.contact.title": "Contato",
     "privacy.contact.body": "Se você enviar um e-mail para gbw196688@126.com para solicitações de suporte ou privacidade, receberemos seu endereço de e-mail, mensagem e quaisquer anexos que você decidir enviar. Nosso provedor de e-mail processa a correspondência, que utilizamos para responder e resolver sua solicitação. Nós os mantemos enquanto for necessário para lidar com a solicitação e qualquer acompanhamento, ou conforme exigido por lei. Você pode solicitar a exclusão no mesmo endereço de e-mail.",
     "nav.support": "Suporte",
@@ -230,7 +230,7 @@ const siteTranslations = {
     "nav.language": "Idioma"
   },
   "th": {
-    "support.title": "รองรับกลองปาล์ม",
+    "support.title": "ฝ่ายสนับสนุน Palm Drums",
     "support.restore.title": "คืนค่าโปร",
     "support.restore.body": "เปิด Palm Drums ไปที่การตั้งค่า เลือกการอัพเกรด Pro แล้วแตะกู้คืนการซื้อ ใช้บัญชี Apple ที่คุณซื้อด้วย",
     "support.save.title": "บันทึกวิดีโอประสิทธิภาพ",
@@ -245,7 +245,7 @@ const siteTranslations = {
     "privacy.purchases.title": "การซื้อ การแชร์ และการสำรองข้อมูล",
     "privacy.purchases.body": "Apple ดำเนินการซื้อผ่าน App Store Palm Drums ใช้ StoreKit เพื่อตรวจสอบว่า Pro ได้รับการปลดล็อคหรือไม่ และเพื่อกู้คืนการซื้อ เมื่อคุณบันทึกหรือแชร์การส่งออก ปลายทางที่คุณเลือกจะจัดการสำเนานั้นภายใต้การตั้งค่าและนโยบายของตนเอง การตั้งค่าอุปกรณ์ของคุณอาจอนุญาตการสำรองข้อมูลระบบด้วย",
     "privacy.retention.title": "การเก็บรักษาและการลบ",
-    "privacy.retention.body": "คุณสามารถลบแทร็กที่นำเข้าและงานที่บันทึกไว้ในแอปได้ หากต้องการล้างข้อมูลแอปในเครื่องใน iOS ให้เลือกลบแอป แอพ Offload เก็บเอกสารและข้อมูล ลบสำเนาที่บันทึกไว้ในรูปภาพ ไฟล์ หรือปลายทางอื่นๆ แยกกัน คุณสามารถเปลี่ยนการเข้าถึงบลูทูธและรูปภาพได้ในการตั้งค่า iOS",
+    "privacy.retention.body": "คุณลบแทร็กที่นำเข้าและการบันทึกที่บันทึกไว้ในแอปได้ หากต้องการล้างข้อมูลแอปในเครื่อง ให้เลือก “ลบแอป” ใน iOS ตัวเลือกที่นำเฉพาะตัวแอปออกจากพื้นที่จัดเก็บจะเก็บเอกสารและข้อมูลไว้ ให้ลบสำเนาที่บันทึกไว้ในแอปรูปภาพ แอปไฟล์ หรือที่อื่นแยกต่างหาก คุณเปลี่ยนสิทธิ์การเข้าถึงบลูทูธและรูปภาพได้ในการตั้งค่า iOS",
     "privacy.contact.title": "ติดต่อ",
     "privacy.contact.body": "หากคุณส่งอีเมลถึง gbw196688@126.com เพื่อขอความช่วยเหลือหรือคำขอความเป็นส่วนตัว เราได้รับที่อยู่อีเมล ข้อความ และไฟล์แนบใด ๆ ที่คุณเลือกส่ง ผู้ให้บริการอีเมลของเราประมวลผลจดหมายโต้ตอบ ซึ่งเราใช้เพื่อตอบสนองและแก้ไขคำขอของคุณ เราเก็บไว้ในขณะที่จำเป็นเพื่อจัดการกับคำขอและการติดตามผลใด ๆ หรือตามที่กฎหมายกำหนด คุณสามารถขอลบได้ที่ที่อยู่อีเมลเดียวกัน",
     "nav.support": "ฝ่ายสนับสนุน",
@@ -253,7 +253,7 @@ const siteTranslations = {
     "nav.language": "ภาษา"
   },
   "vi": {
-    "support.title": "Hỗ trợ trống cọ",
+    "support.title": "Hỗ trợ Palm Drums",
     "support.restore.title": "Khôi phục chuyên nghiệp",
     "support.restore.body": "Mở Palm Drums, đi tới Cài đặt, chọn nâng cấp Pro và nhấn Khôi phục giao dịch mua. Sử dụng Tài khoản Apple mà bạn đã mua ban đầu.",
     "support.save.title": "Lưu video biểu diễn",
@@ -268,7 +268,7 @@ const siteTranslations = {
     "privacy.purchases.title": "Mua, chia sẻ và sao lưu",
     "privacy.purchases.body": "Apple xử lý việc mua hàng thông qua App Store. Palm Drums sử dụng StoreKit để kiểm tra xem Pro đã được mở khóa hay chưa và khôi phục giao dịch mua hàng. Khi bạn lưu hoặc chia sẻ bản xuất, đích đã chọn của bạn sẽ xử lý bản sao đó theo cài đặt và chính sách riêng. Cài đặt thiết bị của bạn cũng có thể cho phép sao lưu hệ thống.",
     "privacy.retention.title": "Giữ lại và xóa",
-    "privacy.retention.body": "Bạn có thể xóa các bản nhạc đã nhập và các tác phẩm đã lưu trong ứng dụng. Để xóa dữ liệu ứng dụng cục bộ trong iOS, hãy chọn Xóa ứng dụng. Ứng dụng Offload lưu giữ tài liệu và dữ liệu. Xóa riêng các bản sao được lưu vào Ảnh, Tệp hoặc các điểm đích khác. Bạn có thể thay đổi quyền truy cập vào Bluetooth và Ảnh trong Cài đặt iOS.",
+    "privacy.retention.body": "Bạn có thể xóa bản nhạc đệm đã nhập và bản thu đã lưu ngay trong ứng dụng. Để xóa dữ liệu cục bộ, hãy chọn “Xóa ứng dụng” trong iOS. Tùy chọn chỉ gỡ ứng dụng khỏi bộ nhớ vẫn giữ lại tài liệu và dữ liệu. Hãy xóa riêng các bản sao đã lưu trong Ảnh, Tệp hoặc ở vị trí khác. Bạn có thể thay đổi quyền truy cập Bluetooth và Ảnh trong phần Cài đặt của iOS.",
     "privacy.contact.title": "Liên hệ",
     "privacy.contact.body": "Nếu bạn gửi email cho gbw196688@126.com để yêu cầu hỗ trợ hoặc quyền riêng tư, chúng tôi sẽ nhận được địa chỉ email, tin nhắn của bạn và mọi tệp đính kèm mà bạn chọn gửi. Nhà cung cấp email của chúng tôi xử lý thư từ mà chúng tôi sử dụng để phản hồi và giải quyết yêu cầu của bạn. Chúng tôi lưu giữ nó khi cần thiết để xử lý yêu cầu và mọi hoạt động tiếp theo hoặc theo yêu cầu của pháp luật. Bạn có thể yêu cầu xóa tại cùng một địa chỉ email.",
     "nav.support": "Hỗ trợ",
