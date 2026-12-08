@@ -5,36 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support · Palm Drums</title>
   <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
+  <script src="language.js" defer></script>
 </head>
 <body>
 <header>
   <nav aria-label="Palm Drums">
     <strong>Palm Drums</strong>
-    <a href="index.html">Support</a>
-    <a href="privacy.html">Privacy Policy</a>
+    <a href="index.html" data-language-link data-copy="nav.support">Support</a>
+    <a href="privacy.html" data-language-link data-copy="nav.privacy">Privacy Policy</a>
   </nav>
+  <label id="language-picker" hidden>
+    <span data-copy="nav.language">Language</span>
+    <select id="site-language"></select>
+  </label>
 </header>
 <main>
-<h1>Palm Drums Support</h1>
-<h2>Restore Pro</h2>
-<p>Open Palm Drums, go to Settings, select the Pro upgrade, and tap Restore Purchases. Use the Apple Account you originally purchased with.</p>
-<h2>Save a performance video</h2>
-<p>From the video preview, choose Save to Photos or Share. If Photos access was denied, you can change it in iOS Settings or export using Share.</p>
+<h1 data-copy="support.title">Palm Drums Support</h1>
+<h2 data-copy="support.restore.title">Restore Pro</h2>
+<p data-copy="support.restore.body">Open Palm Drums, go to Settings, select the Pro upgrade, and tap Restore Purchases. Use the Apple Account you originally purchased with.</p>
+<h2 data-copy="support.save.title">Save a performance video</h2>
+<p data-copy="support.save.body">From the video preview, choose Save to Photos or Share. If Photos access was denied, you can change it in iOS Settings or export using Share.</p>
 
-<section lang="zh-Hans">
+<section lang="zh-Hans" data-language-fallback>
   <h2>常见问题</h2>
   <p>恢复完整版：打开 Palm Drums 的设置，进入解锁完整版页面，点「恢复购买」。请使用购买时的 Apple 账户。</p>
   <p>保存演奏视频：在预览中选择保存到相册或分享。如果未授权添加到相册，可在 iOS 设置中更改权限，也可以通过分享导出。</p>
 </section>
 
 <section id="contact">
-  <h2>Contact / <span lang="zh-Hans">联系支持</span></h2>
+  <h2 data-copy="privacy.contact.title">Contact<span lang="zh-Hans"> / 联系支持</span></h2>
   <p><a href="mailto:gbw196688@126.com">gbw196688@126.com</a></p>
-  <p>For app issues, include your device model, iOS version, app version, and the steps that led to the issue.</p>
-  <p lang="zh-Hans">反馈问题时，请注明设备型号、iOS 版本、App 版本和复现步骤。</p>
+  <p data-copy="support.contact.body">For app issues, include your device model, iOS version, app version, and the steps that led to the issue.</p>
+  <p lang="zh-Hans" data-language-fallback>反馈问题时，请注明设备型号、iOS 版本、App 版本和复现步骤。</p>
 </section>
 
-<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard End User License Agreement</a></p>
+<p><a data-copy="support.eula" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard End User License Agreement</a></p>
 </main>
 </body>
 </html>

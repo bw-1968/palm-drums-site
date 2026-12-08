@@ -5,36 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · Palm Drums</title>
   <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
+  <script src="language.js" defer></script>
 </head>
 <body>
 <header>
   <nav aria-label="Palm Drums">
     <strong>Palm Drums</strong>
-    <a href="index.html">Support</a>
-    <a href="privacy.html">Privacy Policy</a>
+    <a href="index.html" data-language-link data-copy="nav.support">Support</a>
+    <a href="privacy.html" data-language-link data-copy="nav.privacy">Privacy Policy</a>
   </nav>
+  <label id="language-picker" hidden>
+    <span data-copy="nav.language">Language</span>
+    <select id="site-language"></select>
+  </label>
 </header>
 <main>
-<h1>Privacy Policy</h1>
-<nav aria-label="Languages">
+<h1 data-copy="privacy.title">Privacy Policy</h1>
+<nav aria-label="Languages" data-language-fallback>
   <a lang="en" href="#en">English</a>
   <a lang="zh-Hans" href="#zh-Hans">简体中文</a>
   <a lang="zh-Hant" href="#zh-Hant">繁體中文</a>
 </nav>
 <section lang="en" id="en">
-  <h2>Privacy Policy</h2>
-  <h3>App data</h3>
-  <p>Palm Drums does not require an account. The app does not collect personal data, use analytics or advertising SDKs, or track you across apps or websites.</p>
-  <h3>Media and permissions</h3>
-  <p>Audio and video you choose to import, your in-app recordings and MIDI exports, and your settings are processed on your device. Performance recording captures the app’s sound and drum kit. It does not use your microphone or camera. Bluetooth permission is used to connect to compatible MIDI devices. Palm Drums asks for permission to add a video to Photos when you choose to save it there.</p>
-  <h3>Purchases, sharing and backups</h3>
-  <p>Apple processes purchases through the App Store. Palm Drums uses StoreKit to check whether Pro is unlocked and to restore purchases. When you save or share an export, your chosen destination handles that copy under its own settings and policies. Your device settings may also allow system backups.</p>
-  <h3>Retention and deletion</h3>
-  <p>You can delete imported tracks and saved works in the app. To clear local app data in iOS, choose Delete App. Offload App keeps documents and data. Delete copies saved to Photos, Files, or other destinations separately. You can change access to Bluetooth and Photos in iOS Settings.</p>
-  <h3>Contact</h3>
-  <p>If you email <a href="mailto:gbw196688@126.com">gbw196688@126.com</a> for support or privacy requests, we receive your email address, message, and any attachments you choose to send. Our email provider processes the correspondence, which we use to respond and resolve your request. We keep it while needed to handle the request and any follow-up, or as required by law. You can request deletion at the same email address.</p>
+  <h2 data-copy="privacy.title" data-language-fallback>Privacy Policy</h2>
+  <h3 data-copy="privacy.data.title">App data</h3>
+  <p data-copy="privacy.data.body">Palm Drums does not require an account. The app does not collect personal data, use analytics or advertising SDKs, or track you across apps or websites.</p>
+  <h3 data-copy="privacy.media.title">Media and permissions</h3>
+  <p data-copy="privacy.media.body">Audio and video you choose to import, your in-app recordings and MIDI exports, and your settings are processed on your device. Performance recording captures the app’s sound and drum kit. It does not use your microphone or camera. Bluetooth permission is used to connect to compatible MIDI devices. Palm Drums asks for permission to add a video to Photos when you choose to save it there.</p>
+  <h3 data-copy="privacy.purchases.title">Purchases, sharing and backups</h3>
+  <p data-copy="privacy.purchases.body">Apple processes purchases through the App Store. Palm Drums uses StoreKit to check whether Pro is unlocked and to restore purchases. When you save or share an export, your chosen destination handles that copy under its own settings and policies. Your device settings may also allow system backups.</p>
+  <h3 data-copy="privacy.retention.title">Retention and deletion</h3>
+  <p data-copy="privacy.retention.body">You can delete imported tracks and saved works in the app. To clear local app data in iOS, choose Delete App. Offload App keeps documents and data. Delete copies saved to Photos, Files, or other destinations separately. You can change access to Bluetooth and Photos in iOS Settings.</p>
+  <h3 data-copy="privacy.contact.title">Contact</h3>
+  <p data-copy="privacy.contact.body">If you email <a href="mailto:gbw196688@126.com">gbw196688@126.com</a> for support or privacy requests, we receive your email address, message, and any attachments you choose to send. Our email provider processes the correspondence, which we use to respond and resolve your request. We keep it while needed to handle the request and any follow-up, or as required by law. You can request deletion at the same email address.</p>
 </section>
-<section lang="zh-Hans" id="zh-Hans">
+<section lang="zh-Hans" id="zh-Hans" data-language-fallback>
   <h2>隐私政策</h2>
   <h3>应用数据</h3>
   <p>Palm Drums 无需注册账户。应用不会收集个人数据，不使用分析或广告 SDK，也不会跨 App 或网站追踪你。</p>
@@ -47,7 +53,7 @@
   <h3>联系我们</h3>
   <p>如果你通过 <a href="mailto:gbw196688@126.com">gbw196688@126.com</a> 联系客服或提交隐私请求，我们会收到你的邮箱地址、邮件正文以及你主动发送的附件。邮件往来由我们的邮箱服务商处理，我们用这些信息回复并解决你的请求。我们在处理请求及相关后续事项所需期间保留往来记录，法律另有要求时按其规定保留。你可以向同一邮箱申请删除。</p>
 </section>
-<section lang="zh-Hant" id="zh-Hant">
+<section lang="zh-Hant" id="zh-Hant" data-language-fallback>
   <h2>隱私權政策</h2>
   <h3>App 資料</h3>
   <p>Palm Drums 無須註冊帳號。App 不會收集個人資料，不使用分析或廣告 SDK，也不會跨 App 或網站追蹤你。</p>
